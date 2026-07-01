@@ -1,0 +1,14 @@
+{
+    "family": "thickertrees:mega",
+    "tapering": 0.35,
+    "signal_energy": 128.0,
+    "up_probability": 7,
+    "lowest_branch_height": 6,
+    "growth_rate": 0.8,
+    "soil_longevity": 24,
+    "max_branch_radius": 48,
+    "leaves_properties": "dynamictrees:birch",
+    "growth_logic_kit": "dynamictrees:default",
+    "generate_seed": false,
+    "generate_sapling": false
+}

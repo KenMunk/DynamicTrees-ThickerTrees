@@ -1,0 +1,9 @@
+{
+    "type": "thickertrees:mega",
+    "max_branch_radius": 88,
+    "primitive_log": "minecraft:oak_log",
+    "primary_thickness": 8,
+    "secondary_thickness": 5,
+    "generate_surface_root": false,
+    "generate_stripped_branch": false
+}

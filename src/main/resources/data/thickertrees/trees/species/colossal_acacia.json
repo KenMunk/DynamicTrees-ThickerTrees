@@ -1,0 +1,14 @@
+{
+    "family": "thickertrees:mega",
+    "tapering": 0.25,
+    "signal_energy": 256.0,
+    "up_probability": 7,
+    "lowest_branch_height": 12,
+    "growth_rate": 0.5,
+    "soil_longevity": 48,
+    "max_branch_radius": 88,
+    "leaves_properties": "dynamictrees:acacia",
+    "growth_logic_kit": "dynamictrees:default",
+    "generate_seed": false,
+    "generate_sapling": false
+}
